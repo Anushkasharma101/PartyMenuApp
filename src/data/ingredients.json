@@ -1,0 +1,153 @@
+{
+  "1": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Capsicum", "quantity": "1/2 pc" },
+    { "id": 4, "name": "Tomato Gravy", "quantity": "100ml" }
+  ],
+  "2": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Ginger-Garlic Paste", "quantity": "1 tbsp" },
+    { "id": 3, "name": "Onion", "quantity": "2 pcs" }
+  ],
+  "3": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Red Chili Powder", "quantity": "1 tsp" }
+  ],
+  "4": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Tomato Puree", "quantity": "150ml" },
+    { "id": 3, "name": "Cream", "quantity": "50ml" }
+  ],
+  "5": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Green Chili", "quantity": "2" }
+  ],
+  "6": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1/2 pc" },
+    { "id": 3, "name": "Coriander Powder", "quantity": "1 tsp" }
+  ],
+  "7": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Butter", "quantity": "30g" },
+    { "id": 3, "name": "Tomato", "quantity": "2 pcs" }
+  ],
+  "8": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Kasuri Methi", "quantity": "1 tsp" }
+  ],
+  "9": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Tomato Puree", "quantity": "120ml" }
+  ],
+  "10": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Ginger", "quantity": "1 inch" },
+    { "id": 3, "name": "Green Chili", "quantity": "1 pc" }
+  ],
+  "11": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Onion", "quantity": "2 pcs" },
+    { "id": 3, "name": "Butter", "quantity": "20g" }
+  ],
+  "12": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Cumin Seeds", "quantity": "1 tsp" }
+  ],
+  "13": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Tomato", "quantity": "1 pc" },
+    { "id": 3, "name": "Coriander Leaves", "quantity": "2 tbsp" }
+  ],
+  "14": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Red Chili Powder", "quantity": "1 tsp" }
+  ],
+  "15": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1/2 pc" },
+    { "id": 3, "name": "Fresh Cream", "quantity": "40ml" }
+  ],
+  "16": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Tomato", "quantity": "2 pcs" },
+    { "id": 3, "name": "Ginger-Garlic Paste", "quantity": "2 tsp" }
+  ],
+  "17": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Onion", "quantity": "2 pcs" },
+    { "id": 3, "name": "Green Chili", "quantity": "2 pcs" }
+  ],
+  "18": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Coriander Powder", "quantity": "1 tsp" }
+  ],
+  "19": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Tomato Puree", "quantity": "150ml" },
+    { "id": 3, "name": "Kasuri Methi", "quantity": "1 tsp" }
+  ],
+  "20": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Fresh Cream", "quantity": "30ml" }
+  ],
+  "21": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1/2 pc" },
+    { "id": 3, "name": "Tomato", "quantity": "1 pc" }
+  ],
+  "22": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Onion", "quantity": "2 pcs" },
+    { "id": 3, "name": "Ginger", "quantity": "1 inch" }
+  ],
+  "23": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Butter", "quantity": "25g" }
+  ],
+  "24": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Onion", "quantity": "1 pc" },
+    { "id": 3, "name": "Coriander Leaves", "quantity": "2 tbsp" }
+  ],
+  "25": [
+    { "id": 1, "name": "Paneer", "quantity": "250g" },
+    { "id": 2, "name": "Green Chili", "quantity": "1 pc" },
+    { "id": 3, "name": "Kasuri Methi", "quantity": "1 tsp" }
+  ],
+  "26": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Onion", "quantity": "2 pcs" },
+    { "id": 3, "name": "Tomato", "quantity": "2 pcs" }
+  ],
+  "27": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1/2 pc" },
+    { "id": 3, "name": "Fresh Cream", "quantity": "20ml" }
+  ],
+  "28": [
+    { "id": 1, "name": "Paneer", "quantity": "200g" },
+    { "id": 2, "name": "Tomato Puree", "quantity": "150ml" },
+    { "id": 3, "name": "Ginger-Garlic Paste", "quantity": "1 tbsp" }
+  ],
+  "29": [
+    { "id": 1, "name": "Paneer", "quantity": "180g" },
+    { "id": 2, "name": "Onion", "quantity": "2 pcs" },
+    { "id": 3, "name": "Green Chili", "quantity": "3 pcs" }
+  ],
+  "30": [
+    { "id": 1, "name": "Paneer", "quantity": "220g" },
+    { "id": 2, "name": "Capsicum", "quantity": "1 pc" },
+    { "id": 3, "name": "Coriander Powder", "quantity": "1 tsp" }
+  ]
+}
