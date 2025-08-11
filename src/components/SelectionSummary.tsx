@@ -35,7 +35,7 @@ const styles = StyleSheet.create({
     color: "#22223b",
   },
   cta: {
-    backgroundColor: '#3b82f6',
+    backgroundColor: '#1C1C1C',
     borderRadius: 8,
     paddingVertical: 10,
     paddingHorizontal: 34

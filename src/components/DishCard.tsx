@@ -15,6 +15,7 @@ interface DishCardProps {
   onAdd: () => void;
   onRemove: () => void;
   onShowIngredients: () => void;
+  onPress: () => void; // ✅ now used
 }
 
 const DishCard: React.FC<DishCardProps> = ({
@@ -23,8 +24,13 @@ const DishCard: React.FC<DishCardProps> = ({
   onAdd,
   onRemove,
   onShowIngredients,
+  onPress,
 }) => (
-  <View style={[styles.card, selected && styles.selectedCard]}>
+  <TouchableOpacity
+    onPress={onPress} // ✅ whole card tap opens details
+    activeOpacity={0.8}
+    style={[styles.card, selected && styles.selectedCard]}
+  >
     <View
       style={[
         styles.typeDot,
@@ -36,6 +42,7 @@ const DishCard: React.FC<DishCardProps> = ({
     ) : (
       <View style={[styles.image, { backgroundColor: '#e5e7eb' }]} />
     )}
+
     <View style={styles.content}>
       <Text style={styles.name} numberOfLines={1}>
         {dish.name}
@@ -43,7 +50,9 @@ const DishCard: React.FC<DishCardProps> = ({
       <Text style={styles.desc} numberOfLines={2}>
         {dish.description}
       </Text>
+
       <View style={styles.actions}>
+        {/* Add / Remove Button */}
         <TouchableOpacity
           onPress={selected ? onRemove : onAdd}
           style={[
@@ -60,13 +69,25 @@ const DishCard: React.FC<DishCardProps> = ({
             {selected ? 'Remove' : 'Add +'}
           </Text>
         </TouchableOpacity>
-        <TouchableOpacity onPress={onShowIngredients} style="">
-          <Text style={styles.ingredientLink}>
-          <Image source={require('../assets/ingredient.svg')} style={{ width: 30, height: 30 }}/>Ingredient</Text>
+
+        {/* Ingredient Button */}
+        <TouchableOpacity
+          onPress={onShowIngredients}
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Image
+            source={require('../assets/ingredient.png')}
+            style={{ width: 16, height: 16, marginRight: 6 }}
+          />
+          <Text style={styles.ingredientLink}>Ingredient</Text>
         </TouchableOpacity>
       </View>
     </View>
-  </View>
+  </TouchableOpacity>
 );
 
 const styles = StyleSheet.create({
@@ -109,7 +130,6 @@ const styles = StyleSheet.create({
   },
   content: {
     flex: 1,
-    justifyContent: 'center',
   },
   name: {
     fontWeight: 'bold',
@@ -140,10 +160,6 @@ const styles = StyleSheet.create({
   },
   addBtn: {
     backgroundColor: '#FFFFFF',
-    shadowColor: '#1C1C1C',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.15,
-    shadowRadius: 8,
     elevation: 5,
   },
   addBtnText: {
@@ -151,10 +167,6 @@ const styles = StyleSheet.create({
   },
   removeBtn: {
     backgroundColor: '#fff',
-    shadowColor: '#1C1C1C',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.15,
-    shadowRadius: 8,
     elevation: 5,
   },
   removeBtnText: {

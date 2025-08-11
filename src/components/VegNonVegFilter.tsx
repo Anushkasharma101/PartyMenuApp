@@ -1,53 +1,105 @@
-import React from 'react';
-import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
+import React, { useEffect, useRef } from 'react';
+import { View, TouchableOpacity, Animated, StyleSheet } from 'react-native';
 
-type FilterType = 'VEG' | 'NON VEG';
-
-interface VegNonVegFilterProps {
-  filters: Record<FilterType, boolean>;
-  onChange: (type: FilterType) => void;
+interface Filters {
+  VEG: boolean;
+  'NON VEG': boolean;
 }
 
-const VegNonVegFilter: React.FC<VegNonVegFilterProps> = ({ filters, onChange }) => (
-  <View style={styles.row}>
-    {(['VEG', 'NON VEG'] as FilterType[]).map((type, idx) => (
-      <TouchableOpacity
-        key={type}
-        style={[
-          styles.btn,
-          filters[type] && styles.btnActive,
-          idx === 0 && { marginRight: 12 }
-        ]}
-        onPress={() => onChange(type)}
-      >
-        <View style={[styles.dot, { backgroundColor: type === "VEG" ? "#10b981" : "#dc2626" }]} />
-        <Text style={[
-          styles.btnText,
-          filters[type] && styles.btnTextActive,
-        ]}>
-          {type}
-        </Text>
-      </TouchableOpacity>
-    ))}
-  </View>
-);
+interface VegNonVegFilterProps {
+  filters: Filters;
+  onChange: (type: keyof Filters) => void;
+}
+
+interface ToggleProps {
+  color: string;
+  active: boolean;
+  onToggle: () => void;
+}
+
+const VegNonVegToggle: React.FC<ToggleProps> = ({ color, active, onToggle }) => {
+  const anim = useRef(new Animated.Value(active ? 1 : 0)).current;
+
+  useEffect(() => {
+    Animated.timing(anim, {
+      toValue: active ? 1 : 0,
+      duration: 200,
+      useNativeDriver: false,
+    }).start();
+  }, [active,anim]);
+
+  const translateX = anim.interpolate({
+    inputRange: [0, 1],
+    outputRange: [2, 34],
+  });
+
+  const trackColor = anim.interpolate({
+    inputRange: [0, 1],
+    outputRange: ['#e5e7eb', color],
+  });
+
+  return (
+    <TouchableOpacity onPress={onToggle} activeOpacity={0.8}>
+      <Animated.View style={[styles.track, { backgroundColor: trackColor }]}>
+        <Animated.View
+          style={[
+            styles.handle,
+            { borderColor: color, transform: [{ translateX }] },
+          ]}
+        >
+          <View style={[styles.innerCircle, { backgroundColor: color }]} />
+        </Animated.View>
+      </Animated.View>
+    </TouchableOpacity>
+  );
+};
+
+const VegNonVegFilter: React.FC<VegNonVegFilterProps> = ({ filters, onChange }) => {
+  return (
+    <View style={styles.row}>
+      <VegNonVegToggle
+        color="#16a34a"
+        active={filters.VEG}
+        onToggle={() => onChange('VEG')}
+      />
+      <VegNonVegToggle
+        color="#dc2626"
+        active={filters['NON VEG']}
+        onToggle={() => onChange('NON VEG')}
+      />
+    </View>
+  );
+};
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', justifyContent: 'center', marginVertical: 10 },
-  btn: {
+  row: {
     flexDirection: 'row',
-    alignItems: 'center',
-    paddingHorizontal: 15,
-    paddingVertical: 7,
-    borderRadius: 20,
-    borderWidth: 1.5,
-    borderColor: "#3b82f6",
-    backgroundColor: "#fff"
+    gap: 15,
+    justifyContent: 'center',
+    marginTop: 10,
+    marginBottom: 10,
   },
-  btnActive: { backgroundColor: '#3b82f6', borderColor: "#3b82f6" },
-  btnText: { color: '#3b82f6', fontWeight: 'bold', marginLeft: 7, fontSize: 15 },
-  btnTextActive: { color: "#fff" },
-  dot: { width: 12, height: 12, borderRadius: 6, marginRight: 3, borderWidth: 2, borderColor: "#fff" }
+  track: {
+    width: 60,
+    height: 26,
+    borderRadius: 50,
+    justifyContent: 'center',
+    paddingHorizontal: 2,
+  },
+  handle: {
+    width: 20,
+    height: 20,
+    borderRadius: 6,
+    borderWidth: 2,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  innerCircle: {
+    width: 10,
+    height: 10,
+    borderRadius: 6,
+  },
 });
 
 export default VegNonVegFilter;

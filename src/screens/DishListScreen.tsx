@@ -80,13 +80,14 @@ const DishListScreen: React.FC<Props> = ({ navigation }) => {
 
   return (
     <View style={styles.container}>
+      <SearchBar value={search} onChange={setSearch} />
       <CategoryTabs
         categories={CATEGORIES}
         activeCategory={selectedCategory}
         counts={selectionCountByCategory}
         onSelect={setSelectedCategory}
       />
-      <SearchBar value={search} onChange={setSearch} />
+      
       <VegNonVegFilter filters={filters} onChange={toggleFilter} />
       <FlatList
         data={filteredDishes}
@@ -94,6 +95,7 @@ const DishListScreen: React.FC<Props> = ({ navigation }) => {
         renderItem={({ item }) => (
           <DishCard
             dish={item}
+            onPress={() => navigation.navigate('DishSelection', { dish: item })}
             selected={!!selected[item.id]}
             onAdd={() => handleAdd(item.id)}
             onRemove={() => handleRemove(item.id)}
